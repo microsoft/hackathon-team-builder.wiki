@@ -16,7 +16,7 @@ Since you'll be working with an existing application, this repository contains a
 
 Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in to both your Azure and M365 accounts.
 
-[[images/teamfx-team-builder-accounts.png]]
+<img src="images/teamfx-team-builder-accounts.png"/>
 
 In the **subscriptionInfo.json** file, make sure you provide the correct subscription/tenantId information before proceeding.
 
