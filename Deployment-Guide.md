@@ -28,4 +28,14 @@ To begin, you will need:
 
 ### Step 2: Deploy to the Cloud
 
+After the Provisioning process is complete and all resources have been created in Azure, select Deploy to the Cloud from the Teams Toolkit menu.  This will deploy the application to the azure resources that were created.  Note: If you need to update the application, you will use this process to re-deploy the update.
+
 ### Step 3: Publish to Teams
+
+1. To deploy the application to Teams, select Publish to Teams from the Teams Toolkit menu.
+
+1. Open [Teams Admin Portal](https://admin.teams.microsoft.com/) and [Manage Apps](https://admin.teams.microsoft.com/policies/manage-apps) from the Teams Admin menu.  
+
+1. Locate the Team Builder application just deployed, click the name of the App to open the details page.  
+
+1. Change the Publishing Status to Published.
