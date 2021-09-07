@@ -10,6 +10,12 @@ To begin, you will need:
 * Administrative access to Azure Active Directory
 * Teams Admin access to promote Teams App after publishing
 
+### Step 0: Configuration
+
+Since you'll be working with an existing application, this repository contains a folder **.fx** that is used to store configuration parameters. In order to deploy your Teams applications, you need access to an Azure account as well as an M365 account. The VS Code/Teams Toolkit extension provides a way for you to enter this information interactively. Currently this is the easiest way to provide this information. You can use the CLI and provide the username/passwords but it requires that MFA is turned off which is not recommended.
+
+
+
 ### Step 1: Provision Team Builder Resources in Azure
 
 1. Open Visual Studio Code.
