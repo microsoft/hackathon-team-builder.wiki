@@ -16,7 +16,7 @@ Since you'll be working with an existing application, this repository contains a
 
 Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in to both your Azure and M365 accounts.
 
-[[images/provisioning-commands.png]]
+[[images/teamfx-team-builder-accounts.png]]
 
 In the **subscriptionInfo.json** file, make sure you provide the correct subscription/tenantId information before proceeding.
 
@@ -29,7 +29,7 @@ In the **subscriptionInfo.json** file, make sure you provide the correct subscri
 
 3. Select Provision in the Cloud.
 
-[[images/teamfx-team-builder-accounts.png]]
+[[images/provisioning-commands.png]]
 
 4. If required, select a subscription to use for the Azure resources.
 
