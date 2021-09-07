@@ -14,21 +14,26 @@ To begin, you will need:
 
 Since you'll be working with an existing application, this repository contains a folder **.fx** that is used to store configuration parameters. In order to deploy your Teams applications, you need access to an Azure account as well as an M365 account. The VS Code/Teams Toolkit extension provides a way for you to enter this information interactively. Currently this is the easiest way to provide this information. You can use the CLI and provide the username/passwords but it requires that MFA is turned off which is not recommended.
 
+Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in to both your Azure and M365 accounts.
+
+[[images/provisioning-commands.png]]
+
+In the **subscriptionInfo.json** file, make sure you provide the correct subscription/tenantId information before proceeding.
 
 
 ### Step 1: Provision Team Builder Resources in Azure
 
 1. Open Visual Studio Code.
 
-1. Select the Teams Toolkit from the sidebar by selecting the Teams icon.
+2. Select the Teams Toolkit from the sidebar by selecting the Teams icon.
 
-1. Select Provision in the Cloud.
+3. Select Provision in the Cloud.
 
-[[images/provisioning-commands.png]]
+[[images/teamfx-team-builder-accounts.png]]
 
-1. If required, select a subscription to use for the Azure resources.
+4. If required, select a subscription to use for the Azure resources.
 
-1. A dialog warns you that costs may be incurred when running resources in Azure. Press Provision.
+5. A dialog warns you that costs may be incurred when running resources in Azure. Press Provision.
 
 [[images/provision-warning.png]]
 
