@@ -1,0 +1,1 @@
+Running a Hackathon just got easier with the Hackathon Team Builder app for Microsoft Teams.   Team builder allows your Hackathon Teams to create a record of their Team and at the same time the Team's Channel is created.  Other hackers can easily locate and join other teams and organizers have a convenient place to manage the teams.
