@@ -12,6 +12,17 @@ To begin, you will need:
 
 ### Step 1: Provision Team Builder Resources in Azure
 
+1. Open Visual Studio Code.
+
+1. Select the Teams Toolkit from the sidebar by selecting the Teams icon.
+
+1. Select Provision in the Cloud.
+[[images/provision-warning.png]]
+
+1. If required, select a subscription to use for the Azure resources.
+
+1. A dialog warns you that costs may be incurred when running resources in Azure. Press Provision.
+
 ### Step 2: Deploy to the Cloud
 
 ### Step 3: Publish to Teams
