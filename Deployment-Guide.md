@@ -17,11 +17,13 @@ To begin, you will need:
 1. Select the Teams Toolkit from the sidebar by selecting the Teams icon.
 
 1. Select Provision in the Cloud.
+
 [[images/provisioning-commands.png]]
 
 1. If required, select a subscription to use for the Azure resources.
 
 1. A dialog warns you that costs may be incurred when running resources in Azure. Press Provision.
+
 [[images/provision-warning.png]]
 
 ### Step 2: Deploy to the Cloud
