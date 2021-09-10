@@ -16,7 +16,7 @@ Since you'll be working with an existing application, this repository contains a
 
 Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in to both your Azure and M365 accounts.
 
-<img src="images/teamfx-team-builder-accounts.png"/>
+[[images/teamfx-team-builder-accounts.png]]
 
 In the **subscriptionInfo.json** file, make sure you provide the correct subscription/tenantId information before proceeding.
 
@@ -41,12 +41,38 @@ In the **subscriptionInfo.json** file, make sure you provide the correct subscri
 
 After the Provisioning process is complete and all resources have been created in Azure, select Deploy to the Cloud from the Teams Toolkit menu.  This will deploy the application to the azure resources that were created.  Note: If you need to update the application, you will use this process to re-deploy the update.
 
-### Step 3: Publish to Teams
+### Step 3: Publish to Teams (2 Parts: Deploy to Teams & Publish)
+
+**Deploy**
 
 1. To deploy the application to Teams, select Publish to Teams from the Teams Toolkit menu.
 
+[[images/PublishToTeams.png]]
+
+2. Select Install for your organization
+
+[[images/PublishToTeams1.png]]
+
+_Note: VS Code will display the following message to indicate that the Application is being installed._
+
+[[images/PublishToTeams2.png]]
+
+**Publish**
+
 1. Open [Teams Admin Portal](https://admin.teams.microsoft.com/) and [Manage Apps](https://admin.teams.microsoft.com/policies/manage-apps) from the Teams Admin menu.  
 
-1. Locate the Team Builder application just deployed, click the name of the App to open the details page.  
+2. Locate the Team Builder application just deployed, click the name of the App to open the details page.  
 
-1. Change the Publishing Status to Published.
+[[images/TeamsAdmin-ManageApps1.png]]
+
+3. Change the Publishing Status to Published.
+
+[[images/TeamsAdmin-ManageApps2.png]]
+
+[[images/TeamsAdmin-ManageApps3.png]]
+
+[[images/TeamsAdmin-ManageApps4.png]]
+
+4. You should now see the App published in the Teams App store for your organization.
+
+[[images/TeamsAdmin-AppStore.png]]
