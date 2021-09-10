@@ -18,7 +18,7 @@ Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in t
 
 [[images/teamfx-team-builder-accounts.png]]
 
-In the **env.default.json** file, make sure you provide the correct tenantId information before proceeding.
+In the **.fx\env.default.json** file, make sure you provide the correct tenantId information before proceeding.
 
 
 
