@@ -18,7 +18,8 @@ Under the **Accounts** section of your VS Code/Teams Toolkit extension, log in t
 
 [[images/teamfx-team-builder-accounts.png]]
 
-In the **subscriptionInfo.json** file, make sure you provide the correct subscription/tenantId information before proceeding.
+In the **env.default.json** file, make sure you provide the correct tenantId information before proceeding.
+
 
 
 ### Step 1: Provision Team Builder Resources in Azure
