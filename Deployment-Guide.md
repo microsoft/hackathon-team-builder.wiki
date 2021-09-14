@@ -9,6 +9,9 @@ To begin, you will need:
 * Visual Studio Code with [Teams Toolkit Extension](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) to provision app in Azure and to Deploy app to Teams
 * Administrative access to Azure Active Directory
 * Teams Admin access to promote Teams App after publishing
+* Node Modules: 
+1. npm install prettier@1.19.0
+2. npm install @stardust-ui/docs-components
 
 ### Step 0: Configuration
 
