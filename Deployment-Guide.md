@@ -6,12 +6,18 @@ To begin, you will need:
 
 * [Hackathon Database](https://github.com/microsoft/NurseHackAPIs/tree/main/NH4H_2021) to authenticate and store Team data
 * [HackAPI](https://github.com/microsoft/NurseHackAPIs) to interface with Hackathon Database
+* [GraphQL](https://github.com/microsoft/NH4H-GraphQL) to interface with API/Hackathon Database
 * Visual Studio Code with [Teams Toolkit Extension](https://marketplace.visualstudio.com/items?itemName=TeamsDevApp.ms-teams-vscode-extension) to provision app in Azure and to Deploy app to Teams
 * Administrative access to Azure Active Directory
 * Teams Admin access to promote Teams App after publishing
 * Node Modules: 
 1. npm install prettier@1.19.0
 2. npm install @stardust-ui/docs-components
+
+Update Configuration settings in *config.js*:  
+- GRAPHQL_ENDPOINT: 'https://[ENDPOINT].azurewebsites.net/api/hack'
+- HACKAPI_ENDPOINT: 'https://[ENDPOINT].azurewebsites.net/api'
+- HACKAPI_SCOPE: 'api://[SCOPE_ID]/user_impersonation'    
 
 ### Step 0: Configuration
 
