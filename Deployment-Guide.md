@@ -94,6 +94,7 @@ To integrate with GitHub you must have
 * a team in the organization
 * [a GitHub app](https://docs.github.com/en/developers/apps/building-github-apps/creating-a-github-app), which should be [installed](https://docs.github.com/en/developers/apps/managing-github-apps/installing-github-apps) in your organization
 * [a private key for your GitHub app](https://docs.github.com/en/github-ae@latest/developers/apps/building-github-apps/authenticating-with-github-apps)
+
 You will need to add the following secrets to your fork that will be used by .github/workflows and bicep templates in /deploy.
 * HTB_GITHUB_ORG = your org in GitHub
 * HTB_GITHUB_PROD_HEAD_VAL = the name of your app
