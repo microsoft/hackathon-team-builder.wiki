@@ -90,15 +90,15 @@ _Note: VS Code will display the following message to indicate that the Applicati
 **Optional GitHub Integration**
 
 To integrate with GitHub you must have
-    *a GitHub organization
-    *a team in the organization
-    *[a GitHub app](https://docs.github.com/en/developers/apps/building-github-apps/creating-a-github-app), which should be [installed](https://docs.github.com/en/developers/apps/managing-github-apps/installing-github-apps) in your organization
-    *[a private key for your GitHub app](https://docs.github.com/en/github-ae@latest/developers/apps/building-github-apps/authenticating-with-github-apps)
+* a GitHub organization
+* a team in the organization
+* [a GitHub app](https://docs.github.com/en/developers/apps/building-github-apps/creating-a-github-app), which should be [installed](https://docs.github.com/en/developers/apps/managing-github-apps/installing-github-apps) in your organization
+* [a private key for your GitHub app](https://docs.github.com/en/github-ae@latest/developers/apps/building-github-apps/authenticating-with-github-apps)
 You will need to add the following secrets to your fork that will be used by .github/workflows and bicep templates in /deploy.
-    * HTB_GITHUB_ORG = your org in GitHub
-    * HTB_GITHUB_PROD_HEAD_VAL = the name of your app
-    * HTB_GITHUB_INSTALL_ID = the installation ID of your GitHub app on your organization
-    * HTB_GITHUB_APP_ID = your GitHub app ID
-    * HTB_GITHUB_PRIV_KEY = your GitHub app private key
-    * HTB_GITHUB_TEAM_ID = the ID of your GitHub team on your organization - note that this team will own all repositories created through the integration
+* HTB_GITHUB_ORG = your org in GitHub
+* HTB_GITHUB_PROD_HEAD_VAL = the name of your app
+* HTB_GITHUB_INSTALL_ID = the installation ID of your GitHub app on your organization
+* HTB_GITHUB_APP_ID = your GitHub app ID
+* HTB_GITHUB_PRIV_KEY = your GitHub app private key
+* HTB_GITHUB_TEAM_ID = the ID of your GitHub team on your organization - note that this team will own all repositories created through the integration
 Once you have all these secrets created, you can provision the GitHub integration by just running the GitHub action associated with the GitHub integration resources. 
